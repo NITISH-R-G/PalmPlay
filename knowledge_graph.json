@@ -2,30 +2,30 @@
     "modules": {
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python",
-                "mediapipe.tasks.python.vision"
+                "mediapipe.tasks.python.vision",
+                "mediapipe.tasks.python"
             ],
             "functions": [],
             "classes": []
         },
         "app.py": {
             "imports": [
-                "base64",
-                "numpy",
-                "mediapipe",
-                "mutagen.id3",
-                "mediapipe.tasks",
                 "PIL",
+                "mutagen.id3",
+                "time",
                 "random",
                 "cv2",
-                "collections",
-                "mutagen.mp3",
-                "pygame",
-                "mediapipe.tasks.python",
-                "time",
-                "os",
+                "mediapipe.tasks",
+                "streamlit",
+                "base64",
+                "numpy",
                 "io",
-                "streamlit"
+                "mediapipe",
+                "mediapipe.tasks.python",
+                "pygame",
+                "os",
+                "collections",
+                "mutagen.mp3"
             ],
             "functions": [
                 "get_cover_art",
@@ -44,27 +44,27 @@
         "server.py": {
             "imports": [
                 "mutagen.id3",
-                "json",
-                "fastapi",
-                "mutagen.mp3",
-                "os",
-                "base64",
-                "numpy",
-                "fastapi.staticfiles",
-                "cv2",
-                "pygame",
-                "mediapipe.tasks",
-                "uvicorn",
-                "random",
-                "collections",
-                "time",
-                "io",
-                "mediapipe",
-                "PIL",
-                "fastapi.responses",
-                "asyncio",
                 "mediapipe.tasks.python",
-                "fastapi.middleware.cors"
+                "cv2",
+                "os",
+                "fastapi.middleware.cors",
+                "mutagen.mp3",
+                "json",
+                "base64",
+                "mediapipe.tasks",
+                "fastapi.staticfiles",
+                "asyncio",
+                "PIL",
+                "time",
+                "random",
+                "mediapipe",
+                "numpy",
+                "io",
+                "pygame",
+                "collections",
+                "fastapi.responses",
+                "uvicorn",
+                "fastapi"
             ],
             "functions": [
                 "init_hand_detector",
@@ -106,34 +106,34 @@
         },
         "debug_mp.py": {
             "imports": [
-                "mediapipe",
-                "mediapipe.python.solutions"
+                "mediapipe.python.solutions",
+                "mediapipe"
             ],
             "functions": [],
             "classes": []
         },
         "gesture_spotify_player.py": {
             "imports": [
-                "spotipy.oauth2",
-                "ctypes",
-                "os",
-                "numpy",
-                "cv2",
                 "math",
-                "pygame",
-                "tkinter",
-                "mediapipe.tasks",
-                "random",
-                "collections",
-                "spotipy",
-                "time",
-                "pycaw.pycaw",
-                "argparse",
-                "mediapipe",
+                "mediapipe.tasks.python",
+                "cv2",
+                "os",
                 "dotenv",
+                "mediapipe.tasks",
+                "spotipy.oauth2",
+                "time",
+                "random",
                 "comtypes",
                 "traceback",
-                "mediapipe.tasks.python"
+                "mediapipe",
+                "numpy",
+                "pygame",
+                "tkinter",
+                "collections",
+                "pycaw.pycaw",
+                "argparse",
+                "ctypes",
+                "spotipy"
             ],
             "functions": [
                 "now",

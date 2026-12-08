@@ -2,29 +2,29 @@
     "modules": {
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python.vision",
-                "mediapipe.tasks.python"
+                "mediapipe.tasks.python",
+                "mediapipe.tasks.python.vision"
             ],
             "functions": [],
             "classes": []
         },
         "app.py": {
             "imports": [
-                "PIL",
+                "mediapipe.tasks.python",
                 "mutagen.id3",
-                "time",
-                "random",
-                "cv2",
-                "mediapipe.tasks",
-                "streamlit",
-                "base64",
-                "numpy",
                 "io",
                 "mediapipe",
-                "mediapipe.tasks.python",
-                "pygame",
-                "os",
+                "time",
+                "base64",
                 "collections",
+                "streamlit",
+                "random",
+                "pygame",
+                "numpy",
+                "mediapipe.tasks",
+                "cv2",
+                "PIL",
+                "os",
                 "mutagen.mp3"
             ],
             "functions": [
@@ -43,28 +43,28 @@
         },
         "server.py": {
             "imports": [
-                "mutagen.id3",
                 "mediapipe.tasks.python",
-                "cv2",
-                "os",
-                "fastapi.middleware.cors",
-                "mutagen.mp3",
-                "json",
-                "base64",
-                "mediapipe.tasks",
-                "fastapi.staticfiles",
-                "asyncio",
-                "PIL",
-                "time",
-                "random",
+                "mutagen.id3",
                 "mediapipe",
-                "numpy",
-                "io",
-                "pygame",
-                "collections",
-                "fastapi.responses",
+                "base64",
+                "time",
+                "fastapi.middleware.cors",
+                "mediapipe.tasks",
+                "os",
                 "uvicorn",
-                "fastapi"
+                "fastapi",
+                "fastapi.staticfiles",
+                "random",
+                "asyncio",
+                "fastapi.responses",
+                "numpy",
+                "json",
+                "mutagen.mp3",
+                "collections",
+                "pygame",
+                "cv2",
+                "PIL",
+                "io"
             ],
             "functions": [
                 "init_hand_detector",
@@ -95,9 +95,9 @@
         },
         "generate_tone.py": {
             "imports": [
-                "numpy",
                 "scipy.io.wavfile",
-                "os"
+                "os",
+                "numpy"
             ],
             "functions": [
                 "generate_sine_wave"
@@ -106,34 +106,34 @@
         },
         "debug_mp.py": {
             "imports": [
-                "mediapipe.python.solutions",
-                "mediapipe"
+                "mediapipe",
+                "mediapipe.python.solutions"
             ],
             "functions": [],
             "classes": []
         },
         "gesture_spotify_player.py": {
             "imports": [
-                "math",
                 "mediapipe.tasks.python",
-                "cv2",
-                "os",
-                "dotenv",
-                "mediapipe.tasks",
-                "spotipy.oauth2",
+                "mediapipe",
                 "time",
+                "mediapipe.tasks",
+                "os",
+                "pycaw.pycaw",
                 "random",
+                "math",
+                "numpy",
+                "spotipy.oauth2",
+                "collections",
+                "spotipy",
+                "pygame",
+                "cv2",
                 "comtypes",
                 "traceback",
-                "mediapipe",
-                "numpy",
-                "pygame",
-                "tkinter",
-                "collections",
-                "pycaw.pycaw",
-                "argparse",
                 "ctypes",
-                "spotipy"
+                "tkinter",
+                "argparse",
+                "dotenv"
             ],
             "functions": [
                 "now",

@@ -1,30 +1,31 @@
 {
     "modules": {
-        "check_env.py": {
+        "test_tasks_api.py": {
             "imports": [
-                "importlib"
+                "mediapipe.tasks.python",
+                "mediapipe.tasks.python.vision"
             ],
             "functions": [],
             "classes": []
         },
         "app.py": {
             "imports": [
+                "os",
+                "time",
+                "numpy",
+                "mediapipe.tasks.python",
+                "random",
+                "mediapipe.tasks",
+                "mediapipe",
+                "collections",
+                "mutagen.mp3",
+                "cv2",
+                "streamlit",
+                "io",
                 "pygame",
                 "PIL",
-                "mutagen.id3",
-                "random",
-                "numpy",
-                "os",
-                "mediapipe",
-                "mediapipe.tasks",
-                "io",
-                "streamlit",
-                "time",
                 "base64",
-                "cv2",
-                "mediapipe.tasks.python",
-                "mutagen.mp3",
-                "collections"
+                "mutagen.id3"
             ],
             "functions": [
                 "get_cover_art",
@@ -40,28 +41,99 @@
             ],
             "classes": []
         },
+        "server.py": {
+            "imports": [
+                "os",
+                "numpy",
+                "mediapipe.tasks.python",
+                "json",
+                "mediapipe",
+                "asyncio",
+                "base64",
+                "fastapi.middleware.cors",
+                "collections",
+                "cv2",
+                "fastapi.staticfiles",
+                "PIL",
+                "fastapi.responses",
+                "time",
+                "uvicorn",
+                "random",
+                "io",
+                "mutagen.id3",
+                "mediapipe.tasks",
+                "mutagen.mp3",
+                "pygame",
+                "fastapi"
+            ],
+            "functions": [
+                "init_hand_detector",
+                "__init__",
+                "load_folder",
+                "play_track",
+                "toggle_play",
+                "next_track",
+                "prev_track",
+                "set_volume",
+                "get_state",
+                "__init__",
+                "fingers_up",
+                "cooldown_ok",
+                "recognize"
+            ],
+            "classes": [
+                "MusicPlayer",
+                "GestureRecognizer"
+            ]
+        },
+        "check_env.py": {
+            "imports": [
+                "importlib"
+            ],
+            "functions": [],
+            "classes": []
+        },
+        "generate_tone.py": {
+            "imports": [
+                "os",
+                "scipy.io.wavfile",
+                "numpy"
+            ],
+            "functions": [
+                "generate_sine_wave"
+            ],
+            "classes": []
+        },
+        "debug_mp.py": {
+            "imports": [
+                "mediapipe",
+                "mediapipe.python.solutions"
+            ],
+            "functions": [],
+            "classes": []
+        },
         "gesture_spotify_player.py": {
             "imports": [
-                "numpy",
-                "ctypes",
-                "argparse",
-                "math",
-                "pygame",
-                "tkinter",
-                "mediapipe",
-                "comtypes",
-                "collections",
-                "traceback",
-                "random",
                 "os",
-                "mediapipe.tasks",
-                "time",
-                "cv2",
+                "numpy",
+                "math",
                 "mediapipe.tasks.python",
+                "mediapipe",
+                "argparse",
+                "ctypes",
+                "pycaw.pycaw",
                 "spotipy",
+                "collections",
+                "cv2",
+                "comtypes",
+                "time",
+                "random",
+                "traceback",
                 "spotipy.oauth2",
-                "dotenv",
-                "pycaw.pycaw"
+                "tkinter",
+                "mediapipe.tasks",
+                "pygame",
+                "dotenv"
             ],
             "functions": [
                 "now",
@@ -119,78 +191,6 @@
                 "SpotifyController",
                 "LocalController"
             ]
-        },
-        "generate_tone.py": {
-            "imports": [
-                "numpy",
-                "os",
-                "scipy.io.wavfile"
-            ],
-            "functions": [
-                "generate_sine_wave"
-            ],
-            "classes": []
-        },
-        "server.py": {
-            "imports": [
-                "fastapi.staticfiles",
-                "fastapi.middleware.cors",
-                "numpy",
-                "json",
-                "asyncio",
-                "pygame",
-                "uvicorn",
-                "mediapipe",
-                "io",
-                "base64",
-                "mutagen.mp3",
-                "collections",
-                "fastapi",
-                "random",
-                "os",
-                "mediapipe.tasks",
-                "time",
-                "cv2",
-                "mediapipe.tasks.python",
-                "fastapi.responses",
-                "PIL",
-                "mutagen.id3"
-            ],
-            "functions": [
-                "init_hand_detector",
-                "__init__",
-                "load_folder",
-                "play_track",
-                "toggle_play",
-                "next_track",
-                "prev_track",
-                "set_volume",
-                "get_state",
-                "__init__",
-                "fingers_up",
-                "cooldown_ok",
-                "recognize"
-            ],
-            "classes": [
-                "MusicPlayer",
-                "GestureRecognizer"
-            ]
-        },
-        "test_tasks_api.py": {
-            "imports": [
-                "mediapipe.tasks.python",
-                "mediapipe.tasks.python.vision"
-            ],
-            "functions": [],
-            "classes": []
-        },
-        "debug_mp.py": {
-            "imports": [
-                "mediapipe",
-                "mediapipe.python.solutions"
-            ],
-            "functions": [],
-            "classes": []
         }
     },
     "frameworks": [],

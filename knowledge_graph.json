@@ -2,30 +2,30 @@
     "modules": {
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python",
-                "mediapipe.tasks.python.vision"
+                "mediapipe.tasks.python.vision",
+                "mediapipe.tasks.python"
             ],
             "functions": [],
             "classes": []
         },
         "app.py": {
             "imports": [
-                "pygame",
-                "mutagen.id3",
-                "numpy",
-                "io",
-                "mediapipe.tasks",
-                "base64",
+                "PIL",
+                "os",
                 "random",
+                "mediapipe.tasks",
+                "collections",
+                "base64",
                 "streamlit",
                 "time",
-                "mediapipe",
+                "io",
+                "pygame",
                 "mutagen.mp3",
-                "cv2",
                 "mediapipe.tasks.python",
-                "os",
-                "collections",
-                "PIL"
+                "mutagen.id3",
+                "cv2",
+                "mediapipe",
+                "numpy"
             ],
             "functions": [
                 "get_cover_art",
@@ -43,28 +43,28 @@
         },
         "server.py": {
             "imports": [
-                "pygame",
-                "mutagen.id3",
-                "fastapi",
-                "json",
-                "mutagen.mp3",
-                "cv2",
-                "mediapipe.tasks.python",
+                "collections",
                 "base64",
                 "fastapi.middleware.cors",
-                "fastapi.responses",
+                "mutagen.mp3",
+                "mediapipe.tasks.python",
                 "mediapipe",
-                "asyncio",
                 "uvicorn",
-                "numpy",
-                "io",
-                "time",
-                "os",
-                "collections",
-                "PIL",
                 "random",
+                "json",
+                "mutagen.id3",
+                "cv2",
+                "os",
+                "time",
+                "io",
+                "pygame",
+                "fastapi.staticfiles",
+                "PIL",
+                "asyncio",
                 "mediapipe.tasks",
-                "fastapi.staticfiles"
+                "fastapi.responses",
+                "numpy",
+                "fastapi"
             ],
             "functions": [
                 "init_hand_detector",
@@ -106,34 +106,34 @@
         },
         "debug_mp.py": {
             "imports": [
-                "mediapipe",
-                "mediapipe.python.solutions"
+                "mediapipe.python.solutions",
+                "mediapipe"
             ],
             "functions": [],
             "classes": []
         },
         "gesture_spotify_player.py": {
             "imports": [
-                "pygame",
                 "argparse",
-                "traceback",
-                "cv2",
-                "mediapipe.tasks.python",
-                "tkinter",
-                "pycaw.pycaw",
-                "mediapipe",
-                "ctypes",
-                "comtypes",
-                "spotipy",
-                "spotipy.oauth2",
-                "numpy",
-                "time",
-                "os",
                 "collections",
+                "mediapipe.tasks.python",
+                "mediapipe",
+                "pycaw.pycaw",
                 "math",
+                "spotipy.oauth2",
                 "random",
+                "numpy",
+                "cv2",
+                "os",
+                "time",
+                "pygame",
+                "dotenv",
+                "comtypes",
+                "traceback",
                 "mediapipe.tasks",
-                "dotenv"
+                "ctypes",
+                "tkinter",
+                "spotipy"
             ],
             "functions": [
                 "now",

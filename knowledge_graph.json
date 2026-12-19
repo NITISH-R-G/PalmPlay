@@ -9,22 +9,22 @@
         },
         "app.py": {
             "imports": [
-                "pygame",
-                "time",
-                "base64",
                 "mediapipe",
-                "mediapipe.tasks",
-                "random",
-                "mutagen.mp3",
                 "mediapipe.tasks.python",
-                "io",
                 "os",
-                "PIL",
-                "collections",
-                "streamlit",
                 "numpy",
+                "PIL",
+                "random",
+                "io",
+                "pygame",
+                "cv2",
+                "mediapipe.tasks",
+                "base64",
                 "mutagen.id3",
-                "cv2"
+                "mutagen.mp3",
+                "streamlit",
+                "time",
+                "collections"
             ],
             "functions": [
                 "get_cover_art",
@@ -42,26 +42,26 @@
         },
         "gesture_spotify_player.py": {
             "imports": [
+                "mediapipe",
+                "mediapipe.tasks.python",
                 "time",
-                "tkinter",
-                "random",
-                "dotenv",
-                "comtypes",
-                "spotipy",
                 "numpy",
                 "pygame",
-                "mediapipe",
-                "ctypes",
-                "mediapipe.tasks",
-                "traceback",
-                "pycaw.pycaw",
-                "spotipy.oauth2",
-                "argparse",
-                "math",
-                "mediapipe.tasks.python",
+                "dotenv",
                 "os",
+                "traceback",
+                "random",
+                "pycaw.pycaw",
                 "collections",
-                "cv2"
+                "spotipy.oauth2",
+                "tkinter",
+                "comtypes",
+                "argparse",
+                "cv2",
+                "spotipy",
+                "mediapipe.tasks",
+                "ctypes",
+                "math"
             ],
             "functions": [
                 "now",
@@ -122,9 +122,9 @@
         },
         "generate_tone.py": {
             "imports": [
+                "os",
                 "scipy.io.wavfile",
-                "numpy",
-                "os"
+                "numpy"
             ],
             "functions": [
                 "generate_sine_wave"
@@ -133,28 +133,28 @@
         },
         "server.py": {
             "imports": [
-                "time",
-                "random",
-                "fastapi",
-                "fastapi.staticfiles",
-                "numpy",
-                "pygame",
                 "mediapipe",
-                "fastapi.middleware.cors",
-                "mediapipe.tasks",
+                "mediapipe.tasks.python",
+                "PIL",
+                "fastapi.staticfiles",
+                "time",
                 "base64",
+                "asyncio",
+                "fastapi",
+                "numpy",
+                "io",
+                "pygame",
+                "os",
+                "fastapi.middleware.cors",
+                "random",
+                "collections",
+                "uvicorn",
+                "fastapi.responses",
+                "cv2",
+                "mediapipe.tasks",
                 "mutagen.mp3",
                 "json",
-                "PIL",
-                "mutagen.id3",
-                "fastapi.responses",
-                "asyncio",
-                "mediapipe.tasks.python",
-                "cv2",
-                "uvicorn",
-                "os",
-                "collections",
-                "io"
+                "mutagen.id3"
             ],
             "functions": [
                 "init_hand_detector",
@@ -178,8 +178,8 @@
         },
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python",
-                "mediapipe.tasks.python.vision"
+                "mediapipe.tasks.python.vision",
+                "mediapipe.tasks.python"
             ],
             "functions": [],
             "classes": []

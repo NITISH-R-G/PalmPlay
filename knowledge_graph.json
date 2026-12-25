@@ -9,22 +9,22 @@
         },
         "app.py": {
             "imports": [
-                "mediapipe.tasks",
-                "collections",
-                "io",
-                "numpy",
-                "PIL",
-                "cv2",
-                "pygame",
                 "time",
-                "mediapipe.tasks.python",
-                "mutagen.id3",
+                "pygame",
+                "collections",
                 "streamlit",
-                "os",
-                "random",
-                "mediapipe",
+                "numpy",
+                "mediapipe.tasks.python",
                 "mutagen.mp3",
-                "base64"
+                "mediapipe",
+                "random",
+                "PIL",
+                "mediapipe.tasks",
+                "os",
+                "cv2",
+                "io",
+                "base64",
+                "mutagen.id3"
             ],
             "functions": [
                 "get_cover_art",
@@ -42,25 +42,25 @@
         },
         "gesture_spotify_player.py": {
             "imports": [
-                "math",
-                "tkinter",
                 "time",
-                "mediapipe.tasks.python",
-                "comtypes",
-                "pycaw.pycaw",
-                "random",
-                "dotenv",
-                "traceback",
                 "pygame",
-                "mediapipe.tasks",
-                "collections",
-                "os",
-                "argparse",
-                "numpy",
-                "cv2",
-                "ctypes",
                 "spotipy",
+                "mediapipe.tasks.python",
+                "ctypes",
+                "traceback",
+                "tkinter",
+                "numpy",
+                "random",
+                "comtypes",
+                "mediapipe.tasks",
+                "pycaw.pycaw",
                 "mediapipe",
+                "collections",
+                "dotenv",
+                "os",
+                "cv2",
+                "math",
+                "argparse",
                 "spotipy.oauth2"
             ],
             "functions": [
@@ -122,9 +122,9 @@
         },
         "generate_tone.py": {
             "imports": [
+                "scipy.io.wavfile",
                 "os",
-                "numpy",
-                "scipy.io.wavfile"
+                "numpy"
             ],
             "functions": [
                 "generate_sine_wave"
@@ -133,28 +133,28 @@
         },
         "server.py": {
             "imports": [
-                "PIL",
                 "time",
-                "mediapipe.tasks.python",
-                "random",
-                "base64",
-                "io",
-                "fastapi.middleware.cors",
-                "fastapi.responses",
                 "pygame",
-                "asyncio",
-                "fastapi",
-                "mediapipe.tasks",
+                "fastapi.middleware.cors",
+                "mediapipe.tasks.python",
+                "PIL",
+                "base64",
+                "fastapi.responses",
                 "fastapi.staticfiles",
+                "fastapi",
+                "numpy",
+                "random",
+                "mediapipe.tasks",
+                "asyncio",
+                "mediapipe",
+                "io",
                 "collections",
                 "os",
-                "mutagen.mp3",
-                "json",
-                "numpy",
                 "cv2",
                 "uvicorn",
-                "mutagen.id3",
-                "mediapipe"
+                "json",
+                "mutagen.mp3",
+                "mutagen.id3"
             ],
             "functions": [
                 "init_hand_detector",
@@ -178,8 +178,8 @@
         },
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python",
-                "mediapipe.tasks.python.vision"
+                "mediapipe.tasks.python.vision",
+                "mediapipe.tasks.python"
             ],
             "functions": [],
             "classes": []

@@ -1,67 +1,27 @@
 {
     "modules": {
-        "check_env.py": {
-            "imports": [
-                "importlib"
-            ],
-            "functions": [],
-            "classes": []
-        },
-        "app.py": {
-            "imports": [
-                "streamlit",
-                "mediapipe.tasks",
-                "mediapipe.tasks.python",
-                "os",
-                "PIL",
-                "io",
-                "mediapipe",
-                "random",
-                "cv2",
-                "time",
-                "mutagen.mp3",
-                "base64",
-                "collections",
-                "pygame",
-                "mutagen.id3",
-                "numpy"
-            ],
-            "functions": [
-                "get_cover_art",
-                "create_default_cover",
-                "image_to_base64",
-                "load_tracks",
-                "play_track",
-                "toggle_play",
-                "next_track",
-                "prev_track",
-                "set_volume",
-                "main"
-            ],
-            "classes": []
-        },
         "gesture_spotify_player.py": {
             "imports": [
-                "mediapipe.tasks",
-                "mediapipe.tasks.python",
-                "ctypes",
-                "argparse",
-                "pygame",
-                "numpy",
                 "random",
-                "traceback",
                 "collections",
-                "os",
-                "dotenv",
-                "spotipy",
-                "spotipy.oauth2",
                 "pycaw.pycaw",
-                "mediapipe",
-                "tkinter",
-                "cv2",
-                "math",
                 "comtypes",
-                "time"
+                "numpy",
+                "spotipy.oauth2",
+                "tkinter",
+                "dotenv",
+                "mediapipe.tasks",
+                "math",
+                "os",
+                "traceback",
+                "mediapipe",
+                "argparse",
+                "spotipy",
+                "cv2",
+                "pygame",
+                "time",
+                "ctypes",
+                "mediapipe.tasks.python"
             ],
             "functions": [
                 "now",
@@ -120,11 +80,59 @@
                 "LocalController"
             ]
         },
+        "debug_mp.py": {
+            "imports": [
+                "mediapipe",
+                "mediapipe.python.solutions"
+            ],
+            "functions": [],
+            "classes": []
+        },
+        "check_env.py": {
+            "imports": [
+                "importlib"
+            ],
+            "functions": [],
+            "classes": []
+        },
+        "app.py": {
+            "imports": [
+                "pygame",
+                "mediapipe.tasks",
+                "time",
+                "random",
+                "mutagen.id3",
+                "streamlit",
+                "base64",
+                "PIL",
+                "io",
+                "collections",
+                "mutagen.mp3",
+                "os",
+                "mediapipe",
+                "mediapipe.tasks.python",
+                "numpy",
+                "cv2"
+            ],
+            "functions": [
+                "get_cover_art",
+                "create_default_cover",
+                "image_to_base64",
+                "load_tracks",
+                "play_track",
+                "toggle_play",
+                "next_track",
+                "prev_track",
+                "set_volume",
+                "main"
+            ],
+            "classes": []
+        },
         "generate_tone.py": {
             "imports": [
+                "numpy",
                 "os",
-                "scipy.io.wavfile",
-                "numpy"
+                "scipy.io.wavfile"
             ],
             "functions": [
                 "generate_sine_wave"
@@ -133,28 +141,28 @@
         },
         "server.py": {
             "imports": [
-                "mediapipe.tasks",
-                "mediapipe.tasks.python",
-                "asyncio",
-                "io",
-                "pygame",
-                "mutagen.id3",
-                "numpy",
-                "fastapi.middleware.cors",
                 "random",
-                "fastapi.responses",
-                "mutagen.mp3",
+                "mutagen.id3",
                 "collections",
-                "PIL",
-                "os",
+                "io",
+                "numpy",
+                "json",
+                "fastapi.middleware.cors",
+                "fastapi",
+                "mutagen.mp3",
                 "fastapi.staticfiles",
+                "mediapipe.tasks",
+                "asyncio",
+                "fastapi.responses",
+                "os",
                 "mediapipe",
                 "cv2",
-                "fastapi",
+                "pygame",
                 "time",
+                "PIL",
                 "base64",
-                "json",
-                "uvicorn"
+                "uvicorn",
+                "mediapipe.tasks.python"
             ],
             "functions": [
                 "init_hand_detector",
@@ -178,16 +186,8 @@
         },
         "test_tasks_api.py": {
             "imports": [
-                "mediapipe.tasks.python.vision",
-                "mediapipe.tasks.python"
-            ],
-            "functions": [],
-            "classes": []
-        },
-        "debug_mp.py": {
-            "imports": [
-                "mediapipe",
-                "mediapipe.python.solutions"
+                "mediapipe.tasks.python",
+                "mediapipe.tasks.python.vision"
             ],
             "functions": [],
             "classes": []

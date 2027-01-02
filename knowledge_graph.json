@@ -2,26 +2,26 @@
     "modules": {
         "gesture_spotify_player.py": {
             "imports": [
-                "time",
-                "traceback",
-                "random",
-                "os",
-                "dotenv",
-                "mediapipe",
-                "mediapipe.tasks",
-                "math",
-                "ctypes",
-                "pygame",
-                "comtypes",
-                "mediapipe.tasks.python",
-                "pycaw.pycaw",
                 "spotipy.oauth2",
-                "spotipy",
                 "argparse",
-                "collections",
+                "math",
+                "traceback",
+                "dotenv",
+                "tkinter",
+                "mediapipe",
+                "spotipy",
+                "pygame",
+                "random",
+                "mediapipe.tasks.python",
+                "os",
+                "pycaw.pycaw",
                 "cv2",
+                "ctypes",
+                "collections",
+                "comtypes",
                 "numpy",
-                "tkinter"
+                "time",
+                "mediapipe.tasks"
             ],
             "functions": [
                 "now",
@@ -82,36 +82,36 @@
         },
         "debug_mp.py": {
             "imports": [
-                "mediapipe.python.solutions",
-                "mediapipe"
+                "mediapipe",
+                "mediapipe.python.solutions"
             ],
             "functions": [],
             "classes": []
         },
         "server.py": {
             "imports": [
-                "time",
-                "random",
-                "fastapi.middleware.cors",
-                "os",
-                "uvicorn",
-                "mediapipe",
-                "mutagen.mp3",
-                "mediapipe.tasks",
-                "pygame",
-                "base64",
-                "PIL",
-                "fastapi.staticfiles",
-                "fastapi.responses",
-                "mediapipe.tasks.python",
-                "io",
-                "asyncio",
                 "mutagen.id3",
+                "PIL",
+                "uvicorn",
+                "io",
+                "fastapi.responses",
+                "base64",
+                "mediapipe",
+                "asyncio",
+                "json",
+                "pygame",
+                "random",
+                "mutagen.mp3",
+                "mediapipe.tasks.python",
+                "os",
+                "fastapi.staticfiles",
                 "cv2",
-                "numpy",
                 "collections",
-                "fastapi",
-                "json"
+                "fastapi.middleware.cors",
+                "numpy",
+                "time",
+                "mediapipe.tasks",
+                "fastapi"
             ],
             "functions": [
                 "init_hand_detector",
@@ -135,22 +135,22 @@
         },
         "app.py": {
             "imports": [
-                "time",
-                "pygame",
-                "mutagen.mp3",
-                "mediapipe.tasks",
-                "base64",
-                "PIL",
-                "random",
-                "mutagen.id3",
-                "cv2",
                 "streamlit",
-                "os",
-                "numpy",
-                "mediapipe.tasks.python",
                 "io",
+                "mutagen.id3",
+                "pygame",
+                "cv2",
                 "collections",
-                "mediapipe"
+                "random",
+                "numpy",
+                "base64",
+                "time",
+                "PIL",
+                "mediapipe",
+                "mediapipe.tasks",
+                "mediapipe.tasks.python",
+                "mutagen.mp3",
+                "os"
             ],
             "functions": [
                 "get_cover_art",
@@ -176,9 +176,9 @@
         },
         "generate_tone.py": {
             "imports": [
-                "numpy",
+                "scipy.io.wavfile",
                 "os",
-                "scipy.io.wavfile"
+                "numpy"
             ],
             "functions": [
                 "generate_sine_wave"
